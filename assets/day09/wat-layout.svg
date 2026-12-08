@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="wat-layout" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
+<title id="t">사원(왓)의 구성 개략도</title>
+<desc id="d">사원 경내에 있는 건물과 쓰임을 상자로 늘어놓은 개략도. 본당(위히어), 탑(스투파), 승려 숙소, 승려 식당, 정자·강당, 학교, 화장터. 실선 상자는 흔히 있는 것, 점선 상자는 모든 사원에 있지는 않은 것. 상자의 위치는 실제 배치와 무관하며 사원마다 다르다.</desc>
+<style>
+  #wat-layout .t { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; fill: #2A211B; font-size: 16px; font-weight: 500; }
+  #wat-layout .title { font-size: 26px; font-weight: 700; }
+  #wat-layout .b { font-size: 18px; font-weight: 700; }
+  #wat-layout .g { fill: #5A4D43; }
+  #wat-layout .o { fill: #7C3A06; font-weight: 700; }
+</style>
+<rect width="720" height="520" fill="#FFFFFF"/>
+<text class="t title" x="20" y="38">사원(왓)에는 무엇이 있을까</text>
+<rect x="14" y="56" width="692" height="388" rx="14" fill="#FFFBF5" stroke="#B45309" stroke-width="2.5"/>
+<text class="t g" x="30" y="80">사원 경내</text>
+<rect x="30" y="92" width="432" height="92" rx="10" fill="#FDEBD3" stroke="#B45309" stroke-width="2.5"/>
+<text class="t b" x="44" y="120">본당(위히어)</text>
+<text class="t" x="44" y="146">불상을 모신 기도의 방이에요.</text>
+<text class="t" x="44" y="168">시마(경계석)로 표시한 구역에서 구족계 의식을 해요.</text>
+<rect x="478" y="92" width="212" height="92" rx="10" fill="#FFFFFF" stroke="#8C7B6B" stroke-width="2" stroke-dasharray="8 5"/>
+<text class="t b" x="492" y="120">탑(스투파)</text>
+<text class="t" x="492" y="146">사리나 화장한 유골을</text>
+<text class="t" x="492" y="168">담은 함을 모셔요.</text>
+<rect x="30" y="200" width="200" height="100" rx="10" fill="#FDEBD3" stroke="#B45309" stroke-width="2.5"/>
+<text class="t b" x="44" y="228">승려 숙소</text>
+<text class="t" x="44" y="254">승려가 지내는 작은 집.</text>
+<rect x="245" y="200" width="200" height="100" rx="10" fill="#FDEBD3" stroke="#B45309" stroke-width="2.5"/>
+<text class="t b" x="259" y="228">승려 식당</text>
+<text class="t" x="259" y="254">승려가 모여 식사해요.</text>
+<text class="t" x="259" y="276">의례 때는 재가자도 모여요.</text>
+<rect x="460" y="200" width="230" height="100" rx="10" fill="#FFFFFF" stroke="#8C7B6B" stroke-width="2" stroke-dasharray="8 5"/>
+<text class="t b" x="474" y="228">정자·강당</text>
+<text class="t" x="474" y="254">쉬거나 모이고 배우는 곳.</text>
+<text class="t" x="474" y="276">모든 사원에 있지는 않아요.</text>
+<rect x="30" y="316" width="200" height="110" rx="10" fill="#FFFFFF" stroke="#8C7B6B" stroke-width="2" stroke-dasharray="8 5"/>
+<text class="t b" x="44" y="344">학교</text>
+<text class="t" x="44" y="370">많은 사원이 경내나</text>
+<text class="t" x="44" y="392">가까이에 두어요.</text>
+<rect x="245" y="316" width="200" height="110" rx="10" fill="#FFFFFF" stroke="#8C7B6B" stroke-width="2" stroke-dasharray="8 5"/>
+<text class="t b" x="259" y="344">화장터</text>
+<text class="t" x="259" y="370">일부 사원에만 있어요.</text>
+<rect x="468" y="326" width="34" height="20" rx="4" fill="#FDEBD3" stroke="#B45309" stroke-width="2.5"/><text class="t" x="510" y="342">대부분 사원에 있어요</text>
+<rect x="468" y="360" width="34" height="20" rx="4" fill="#FFFFFF" stroke="#8C7B6B" stroke-width="2" stroke-dasharray="6 4"/><text class="t" x="510" y="376">없는 사원도 있어요</text>
+<text class="t o" x="360" y="474" text-anchor="middle">개략도(실제 배치는 사원마다 달라요)</text>
+<text class="t g" x="360" y="500" text-anchor="middle">상자의 위치는 뜻이 없어요. 어떤 건물이 있고 무엇에 쓰는지만 보세요.</text>
+</svg>

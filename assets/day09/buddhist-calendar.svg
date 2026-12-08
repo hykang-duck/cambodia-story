@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="buddhist-calendar" viewBox="0 0 720 500" width="720" height="500" role="img" aria-labelledby="t d">
+<title id="t">불교 연간 행사 달력</title>
+<desc id="d">1월부터 12월까지의 띠 위에 불교 행사의 대략적인 시기를 막대로 표시한 그림. 미억 보찌어는 2~3월, 위삭 보찌어는 4~5월, 우안거는 7월에 시작해 10월에 끝나고, 까턴은 10~11월. 프춤번은 음력 10월 후반의 15일 기간이며 막대 없이 글로만 적었다. 음력이라 해마다 날짜가 달라진다.</desc>
+<style>
+  #buddhist-calendar .t { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; fill: #2A211B; font-size: 16px; font-weight: 500; }
+  #buddhist-calendar .title { font-size: 26px; font-weight: 700; }
+  #buddhist-calendar .b { font-size: 18px; font-weight: 700; }
+  #buddhist-calendar .g { fill: #5A4D43; }
+  #buddhist-calendar .o { fill: #7C3A06; font-weight: 700; }
+</style>
+<rect width="720" height="500" fill="#FFFFFF"/>
+<text class="t title" x="20" y="38">불교 행사 달력</text>
+<rect x="170" y="62" width="45" height="32" fill="#F3E9DB"/>
+<text class="t b" x="192.5" y="85" text-anchor="middle">1월</text>
+<rect x="215" y="62" width="45" height="32" fill="#FAF4EA"/>
+<text class="t b" x="237.5" y="85" text-anchor="middle">2월</text>
+<rect x="260" y="62" width="45" height="32" fill="#F3E9DB"/>
+<text class="t b" x="282.5" y="85" text-anchor="middle">3월</text>
+<rect x="305" y="62" width="45" height="32" fill="#FAF4EA"/>
+<text class="t b" x="327.5" y="85" text-anchor="middle">4월</text>
+<rect x="350" y="62" width="45" height="32" fill="#F3E9DB"/>
+<text class="t b" x="372.5" y="85" text-anchor="middle">5월</text>
+<rect x="395" y="62" width="45" height="32" fill="#FAF4EA"/>
+<text class="t b" x="417.5" y="85" text-anchor="middle">6월</text>
+<rect x="440" y="62" width="45" height="32" fill="#F3E9DB"/>
+<text class="t b" x="462.5" y="85" text-anchor="middle">7월</text>
+<rect x="485" y="62" width="45" height="32" fill="#FAF4EA"/>
+<text class="t b" x="507.5" y="85" text-anchor="middle">8월</text>
+<rect x="530" y="62" width="45" height="32" fill="#F3E9DB"/>
+<text class="t b" x="552.5" y="85" text-anchor="middle">9월</text>
+<rect x="575" y="62" width="45" height="32" fill="#FAF4EA"/>
+<text class="t b" x="597.5" y="85" text-anchor="middle">10월</text>
+<rect x="620" y="62" width="45" height="32" fill="#F3E9DB"/>
+<text class="t b" x="642.5" y="85" text-anchor="middle">11월</text>
+<rect x="665" y="62" width="45" height="32" fill="#FAF4EA"/>
+<text class="t b" x="687.5" y="85" text-anchor="middle">12월</text>
+<rect x="170" y="94" width="45" height="62" fill="#FFFFFF"/>
+<rect x="215" y="94" width="45" height="62" fill="#FCF9F3"/>
+<rect x="260" y="94" width="45" height="62" fill="#FFFFFF"/>
+<rect x="305" y="94" width="45" height="62" fill="#FCF9F3"/>
+<rect x="350" y="94" width="45" height="62" fill="#FFFFFF"/>
+<rect x="395" y="94" width="45" height="62" fill="#FCF9F3"/>
+<rect x="440" y="94" width="45" height="62" fill="#FFFFFF"/>
+<rect x="485" y="94" width="45" height="62" fill="#FCF9F3"/>
+<rect x="530" y="94" width="45" height="62" fill="#FFFFFF"/>
+<rect x="575" y="94" width="45" height="62" fill="#FCF9F3"/>
+<rect x="620" y="94" width="45" height="62" fill="#FFFFFF"/>
+<rect x="665" y="94" width="45" height="62" fill="#FCF9F3"/>
+<line x1="10" y1="156" x2="710" y2="156" stroke="#D9CDBB" stroke-width="1"/>
+<text class="t b" x="12" y="120">미억 보찌어</text>
+<text class="t g" x="12" y="143">2~3월경</text>
+<rect x="218" y="106" width="84" height="38" rx="8" fill="#B45309"/>
+<text class="t b" x="260.0" y="131" text-anchor="middle" fill="#FFFFFF" style="fill:#FFFFFF">2~3월</text>
+<rect x="170" y="156" width="45" height="62" fill="#FFFFFF"/>
+<rect x="215" y="156" width="45" height="62" fill="#FCF9F3"/>
+<rect x="260" y="156" width="45" height="62" fill="#FFFFFF"/>
+<rect x="305" y="156" width="45" height="62" fill="#FCF9F3"/>
+<rect x="350" y="156" width="45" height="62" fill="#FFFFFF"/>
+<rect x="395" y="156" width="45" height="62" fill="#FCF9F3"/>
+<rect x="440" y="156" width="45" height="62" fill="#FFFFFF"/>
+<rect x="485" y="156" width="45" height="62" fill="#FCF9F3"/>
+<rect x="530" y="156" width="45" height="62" fill="#FFFFFF"/>
+<rect x="575" y="156" width="45" height="62" fill="#FCF9F3"/>
+<rect x="620" y="156" width="45" height="62" fill="#FFFFFF"/>
+<rect x="665" y="156" width="45" height="62" fill="#FCF9F3"/>
+<line x1="10" y1="218" x2="710" y2="218" stroke="#D9CDBB" stroke-width="1"/>
+<text class="t b" x="12" y="182">위삭 보찌어</text>
+<text class="t g" x="12" y="205">4~5월경</text>
+<rect x="308" y="168" width="84" height="38" rx="8" fill="#B45309"/>
+<text class="t b" x="350.0" y="193" text-anchor="middle" fill="#FFFFFF" style="fill:#FFFFFF">4~5월</text>
+<rect x="170" y="218" width="45" height="62" fill="#FFFFFF"/>
+<rect x="215" y="218" width="45" height="62" fill="#FCF9F3"/>
+<rect x="260" y="218" width="45" height="62" fill="#FFFFFF"/>
+<rect x="305" y="218" width="45" height="62" fill="#FCF9F3"/>
+<rect x="350" y="218" width="45" height="62" fill="#FFFFFF"/>
+<rect x="395" y="218" width="45" height="62" fill="#FCF9F3"/>
+<rect x="440" y="218" width="45" height="62" fill="#FFFFFF"/>
+<rect x="485" y="218" width="45" height="62" fill="#FCF9F3"/>
+<rect x="530" y="218" width="45" height="62" fill="#FFFFFF"/>
+<rect x="575" y="218" width="45" height="62" fill="#FCF9F3"/>
+<rect x="620" y="218" width="45" height="62" fill="#FFFFFF"/>
+<rect x="665" y="218" width="45" height="62" fill="#FCF9F3"/>
+<line x1="10" y1="280" x2="710" y2="280" stroke="#D9CDBB" stroke-width="1"/>
+<text class="t b" x="12" y="244">우안거</text>
+<text class="t g" x="12" y="267">7월 시작 ~ 10월 끝</text>
+<rect x="443" y="230" width="174" height="38" rx="8" fill="#7A5B3C"/>
+<text class="t b" x="530.0" y="255" text-anchor="middle" fill="#FFFFFF" style="fill:#FFFFFF">7월~10월</text>
+<rect x="170" y="280" width="45" height="62" fill="#FFFFFF"/>
+<rect x="215" y="280" width="45" height="62" fill="#FCF9F3"/>
+<rect x="260" y="280" width="45" height="62" fill="#FFFFFF"/>
+<rect x="305" y="280" width="45" height="62" fill="#FCF9F3"/>
+<rect x="350" y="280" width="45" height="62" fill="#FFFFFF"/>
+<rect x="395" y="280" width="45" height="62" fill="#FCF9F3"/>
+<rect x="440" y="280" width="45" height="62" fill="#FFFFFF"/>
+<rect x="485" y="280" width="45" height="62" fill="#FCF9F3"/>
+<rect x="530" y="280" width="45" height="62" fill="#FFFFFF"/>
+<rect x="575" y="280" width="45" height="62" fill="#FCF9F3"/>
+<rect x="620" y="280" width="45" height="62" fill="#FFFFFF"/>
+<rect x="665" y="280" width="45" height="62" fill="#FCF9F3"/>
+<line x1="10" y1="342" x2="710" y2="342" stroke="#D9CDBB" stroke-width="1"/>
+<text class="t b" x="12" y="306">까턴</text>
+<text class="t g" x="12" y="329">10~11월경</text>
+<rect x="578" y="292" width="84" height="38" rx="8" fill="#B45309"/>
+<text class="t b" x="620.0" y="317" text-anchor="middle" fill="#FFFFFF" style="fill:#FFFFFF">10~11월</text>
+<rect x="170" y="342" width="45" height="62" fill="#FFFFFF"/>
+<rect x="215" y="342" width="45" height="62" fill="#FCF9F3"/>
+<rect x="260" y="342" width="45" height="62" fill="#FFFFFF"/>
+<rect x="305" y="342" width="45" height="62" fill="#FCF9F3"/>
+<rect x="350" y="342" width="45" height="62" fill="#FFFFFF"/>
+<rect x="395" y="342" width="45" height="62" fill="#FCF9F3"/>
+<rect x="440" y="342" width="45" height="62" fill="#FFFFFF"/>
+<rect x="485" y="342" width="45" height="62" fill="#FCF9F3"/>
+<rect x="530" y="342" width="45" height="62" fill="#FFFFFF"/>
+<rect x="575" y="342" width="45" height="62" fill="#FCF9F3"/>
+<rect x="620" y="342" width="45" height="62" fill="#FFFFFF"/>
+<rect x="665" y="342" width="45" height="62" fill="#FCF9F3"/>
+<line x1="10" y1="404" x2="710" y2="404" stroke="#D9CDBB" stroke-width="1"/>
+<text class="t b" x="12" y="368">프춤번</text>
+<text class="t g" x="12" y="391">음력 10월 후반</text>
+<rect x="173" y="354" width="534" height="38" rx="8" fill="none" stroke="#8C7B6B" stroke-width="2" stroke-dasharray="8 5"/>
+<text class="t g" x="440" y="379" text-anchor="middle">15일 기간 · 양력 월은 해마다 달라요 (이름과 시기만)</text>
+<text class="t o" x="360" y="434" text-anchor="middle">모두 음력이라 해마다 날짜가 달라져요</text>
+<text class="t g" x="360" y="460" text-anchor="middle">월 범위는 대략이에요. 막대는 시기의 폭일 뿐 행사 날짜가 아니에요.</text>
+</svg>
