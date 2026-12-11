@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="festival-calendar" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
+<title id="t">캄보디아 3대 명절 연간 달력</title>
+<desc id="d">1월부터 12월까지의 띠 위에 세 명절을 놓은 그림. 쫄츠남 트마이(새해)는 4월 중순으로 2027년에는 4월 14~16일. 프춤번은 9월 말에서 10월 중순으로 2027년 공휴일은 9월 29일~10월 1일이며 전체는 칸 번 14일과 프춤번 당일을 합친 15일. 본 옴 뚝(물 축제)은 11월로 2027년 11월 12~14일. 위의 띠는 우기 무렵(5~10월)과 건기 무렵(11~4월). 2027년 날짜는 2026년 9월 발표된 공휴일령 보도 기준이다.</desc>
+<style>
+  #festival-calendar .t { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; fill: #2A211B; font-size: 17px; font-weight: 500; }
+  #festival-calendar .kh { font-family: "Leelawadee UI", "Noto Sans Khmer", sans-serif; fill: #7C3A06; font-size: 20px; font-weight: 400; }
+  #festival-calendar .title { font-size: 25px; font-weight: 700; }
+  #festival-calendar .name { font-size: 21px; font-weight: 700; fill: #7C3A06; }
+  #festival-calendar .mon { font-size: 16px; font-weight: 700; fill: #5A4D43; }
+  #festival-calendar .small { font-size: 16px; fill: #5A4D43; }
+  #festival-calendar .big { font-size: 18px; font-weight: 700; }
+  #festival-calendar .band-t { fill: #fff; font-size: 16px; font-weight: 700; }
+  #festival-calendar .grid { stroke: #E4D9C8; stroke-width: 1; }
+  #festival-calendar .rain { fill: #3E6A73; }
+  #festival-calendar .dry { fill: #7A5B3C; }
+  #festival-calendar .range { fill: #F6D9B0; stroke: #B45309; stroke-width: 2; }
+  #festival-calendar .hol { fill: #B45309; }
+  #festival-calendar .day { fill: #F6D9B0; stroke: #B45309; stroke-width: 1.5; }
+  #festival-calendar .day15 { fill: #B45309; stroke: #7C3A06; stroke-width: 1.5; }
+</style>
+<rect width="720" height="520" fill="#FFFFFF"/>
+<text class="t title" x="40" y="34">명절 달력: 언제 가면 무엇을 만날까</text>
+<rect class="dry" x="40" y="52" width="220" height="26"/>
+<rect class="rain" x="260" y="52" width="330" height="26"/>
+<rect class="dry" x="590" y="52" width="110" height="26"/>
+<text class="band-t" x="150" y="71" text-anchor="middle">건기 무렵</text>
+<text class="band-t" x="425" y="71" text-anchor="middle">우기 무렵</text>
+<text class="band-t" x="645" y="71" text-anchor="middle">건기 무렵</text>
+<text class="t mon" x="67.5" y="101" text-anchor="middle">1월</text>
+<text class="t mon" x="122.5" y="101" text-anchor="middle">2월</text>
+<text class="t mon" x="177.5" y="101" text-anchor="middle">3월</text>
+<text class="t mon" x="232.5" y="101" text-anchor="middle">4월</text>
+<text class="t mon" x="287.5" y="101" text-anchor="middle">5월</text>
+<text class="t mon" x="342.5" y="101" text-anchor="middle">6월</text>
+<text class="t mon" x="397.5" y="101" text-anchor="middle">7월</text>
+<text class="t mon" x="452.5" y="101" text-anchor="middle">8월</text>
+<text class="t mon" x="507.5" y="101" text-anchor="middle">9월</text>
+<text class="t mon" x="562.5" y="101" text-anchor="middle">10월</text>
+<text class="t mon" x="617.5" y="101" text-anchor="middle">11월</text>
+<text class="t mon" x="672.5" y="101" text-anchor="middle">12월</text>
+<line class="grid" x1="40" y1="108" x2="40" y2="440"/>
+<line class="grid" x1="95" y1="108" x2="95" y2="440"/>
+<line class="grid" x1="150" y1="108" x2="150" y2="440"/>
+<line class="grid" x1="205" y1="108" x2="205" y2="440"/>
+<line class="grid" x1="260" y1="108" x2="260" y2="440"/>
+<line class="grid" x1="315" y1="108" x2="315" y2="440"/>
+<line class="grid" x1="370" y1="108" x2="370" y2="440"/>
+<line class="grid" x1="425" y1="108" x2="425" y2="440"/>
+<line class="grid" x1="480" y1="108" x2="480" y2="440"/>
+<line class="grid" x1="535" y1="108" x2="535" y2="440"/>
+<line class="grid" x1="590" y1="108" x2="590" y2="440"/>
+<line class="grid" x1="645" y1="108" x2="645" y2="440"/>
+<line class="grid" x1="700" y1="108" x2="700" y2="440"/>
+<text class="t name" x="40" y="138">쫄츠남 트마이(새해)</text>
+<text class="kh" x="274" y="138">ចូលឆ្នាំថ្មី</text>
+<rect class="range" x="205" y="152" width="55" height="26" rx="4"/>
+<rect class="hol" x="228.8" y="152" width="9" height="26" rx="2"/>
+<text class="t big" x="270" y="171">2027년 4월 14~16일 (3일)</text>
+<text class="t small" x="270" y="194">2026년 4월 14~16일</text>
+<text class="t name" x="40" y="238">프춤번</text>
+<text class="kh" x="114" y="238">ភ្ជុំបិណ្ឌ</text>
+<rect class="range" x="524.0" y="252" width="41.2" height="26" rx="4"/>
+<rect class="hol" x="531.3" y="252" width="9.5" height="26" rx="2"/>
+<text class="t big" x="514.0" y="271" text-anchor="end">2027년 9월 29일~10월 1일 (3일)</text>
+<text class="t small" x="514.0" y="294" text-anchor="end">2026년 10월 10~12일</text>
+<text class="t small" x="40" y="324">전체 15일</text>
+<rect class="day" x="128" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="149" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="170" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="191" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="212" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="233" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="254" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="275" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="296" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="317" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="338" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="359" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="380" y="310" width="18" height="20" rx="3"/>
+<rect class="day" x="401" y="310" width="18" height="20" rx="3"/>
+<rect class="day15" x="422" y="310" width="18" height="20" rx="3"/>
+<text class="t small" x="40" y="352">앞 14일 칸 번 + 15일째 프춤번 당일 (위의 월 눈금과는 따로 그린 그림이에요)</text>
+
+<text class="t name" x="40" y="388">본 옴 뚝(물 축제)</text>
+<text class="kh" x="274" y="388">បុណ្យអុំទូក</text>
+<rect class="range" x="590" y="402" width="55" height="26" rx="4"/>
+<rect class="hol" x="610.2" y="402" width="10" height="26" rx="2"/>
+<text class="t big" x="580" y="421" text-anchor="end">2027년 11월 12~14일 (3일)</text>
+<text class="t small" x="580" y="444" text-anchor="end">2026년 11월 23~25일 (프놈펜 행사는 열리지 않음)</text>
+<text class="t small" x="40" y="478">2027년 날짜는 2026년 9월 발표된 공휴일령 보도 기준이에요(정부 원문은 미확인).</text>
+<text class="t small" x="40" y="500">진한 칸은 공휴일(15일 줄에서는 당일), 옅은 칸은 그 달의 범위예요.</text>
+</svg>
