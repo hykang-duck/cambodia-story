@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 514" width="720" height="514" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-label="나이 사다리: 나이와 세대에 따라 부르는 크메르어 호칭">
+<rect width="720" height="514" fill="#fff"/>
+<text x="360.0" y="30" font-size="22" font-weight="700" fill="#222" text-anchor="middle">나이 사다리: 나보다 얼마나 위인가로 부르는 말</text>
+<line x1="36" y1="64" x2="36" y2="454" stroke="#B9B2AA" stroke-width="3"/>
+<polygon points="36,52 29,64 43,64" fill="#B9B2AA"/>
+<circle cx="36" cy="87.0" r="8" fill="#fff" stroke="#8A8178" stroke-width="3"/>
+<text x="58" y="93.0" font-size="16" fill="#222">할아버지·할머니 또래</text>
+<rect x="250" y="53.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="320.0" y="75.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">តា</text>
+<text x="320.0" y="99.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">따 <tspan font-weight="400" fill="#555">ta</tspan></text>
+<text x="320.0" y="116.0" font-size="16" fill="#555" text-anchor="middle">할아버지뻘</text>
+<rect x="405" y="53.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="475.0" y="75.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">យាយ</text>
+<text x="475.0" y="99.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">예이 <tspan font-weight="400" fill="#555">yeay</tspan></text>
+<text x="475.0" y="116.0" font-size="16" fill="#555" text-anchor="middle">할머니뻘</text>
+<circle cx="36" cy="173.0" r="8" fill="#fff" stroke="#8A8178" stroke-width="3"/>
+<text x="58" y="179.0" font-size="16" fill="#222">부모님 또래</text>
+<rect x="250" y="139.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="320.0" y="161.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">អ៊ំ</text>
+<text x="320.0" y="185.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">움* <tspan font-weight="400" fill="#555">um</tspan></text>
+<text x="320.0" y="202.0" font-size="16" fill="#555" text-anchor="middle">부모님보다 손위</text>
+<rect x="405" y="139.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="475.0" y="161.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">ពូ</text>
+<text x="475.0" y="185.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">뿌 <tspan font-weight="400" fill="#555">pu</tspan></text>
+<text x="475.0" y="202.0" font-size="16" fill="#555" text-anchor="middle">삼촌뻘</text>
+<rect x="560" y="139.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="630.0" y="161.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">មីង</text>
+<text x="630.0" y="185.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">밍 <tspan font-weight="400" fill="#555">ming</tspan></text>
+<text x="630.0" y="202.0" font-size="16" fill="#555" text-anchor="middle">이모·고모뻘</text>
+<circle cx="36" cy="259.0" r="8" fill="#fff" stroke="#8A8178" stroke-width="3"/>
+<text x="58" y="256.0" font-size="16" fill="#222">나보다 위</text><text x="58" y="276.0" font-size="16" fill="#555">(비슷하거나 조금 위)</text>
+<rect x="250" y="225.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="320.0" y="247.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">បង</text>
+<text x="320.0" y="271.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">벙 <tspan font-weight="400" fill="#555">bong</tspan></text>
+<text x="320.0" y="288.0" font-size="16" fill="#555" text-anchor="middle">형·누나뻘</text>
+<circle cx="36" cy="345.0" r="17" fill="#B45309"/>
+<text x="36" y="351.0" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">나</text>
+<text x="70" y="351.0" font-size="18" font-weight="700" fill="#B45309">가운데: 나</text>
+<line x1="250" y1="345.0" x2="700" y2="345.0" stroke="#E5E1DC" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="36" cy="431.0" r="8" fill="#fff" stroke="#8A8178" stroke-width="3"/>
+<text x="58" y="437.0" font-size="16" fill="#222">나보다 아래</text>
+<rect x="250" y="397.0" width="140" height="68" rx="10" fill="#FBF3EA" stroke="#B45309" stroke-width="1.5"/>
+<text x="320.0" y="419.0" font-size="22" font-family="'Leelawadee UI','Noto Sans Khmer',sans-serif" fill="#222" text-anchor="middle">ប្អូន</text>
+<text x="320.0" y="443.0" font-size="16" font-weight="700" fill="#B45309" text-anchor="middle">뽀운 <tspan font-weight="400" fill="#555">p'oun</tspan></text>
+<text x="320.0" y="460.0" font-size="16" fill="#555" text-anchor="middle">동생뻘</text>
+<text x="360.0" y="500" font-size="16" fill="#444" text-anchor="middle">한글 발음은 어림이에요. * 표시는 더 불확실한 표기예요.</text>
+</svg>

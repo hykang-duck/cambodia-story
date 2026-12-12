@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 514" width="720" height="514" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-label="2024년 캄보디아와 한국의 인구 피라미드 비교">
+<rect width="720" height="514" fill="#fff"/>
+<text x="46" y="80" font-size="16" fill="#555" text-anchor="end">나이</text>
+<text x="46" y="105" font-size="16" fill="#555" text-anchor="end">85+</text>
+<text x="46" y="156" font-size="16" fill="#555" text-anchor="end">70</text>
+<text x="46" y="190" font-size="16" fill="#555" text-anchor="end">60</text>
+<text x="46" y="224" font-size="16" fill="#555" text-anchor="end">50</text>
+<text x="46" y="258" font-size="16" fill="#555" text-anchor="end">40</text>
+<text x="46" y="292" font-size="16" fill="#555" text-anchor="end">30</text>
+<text x="46" y="326" font-size="16" fill="#555" text-anchor="end">20</text>
+<text x="46" y="360" font-size="16" fill="#555" text-anchor="end">10</text>
+<text x="46" y="394" font-size="16" fill="#555" text-anchor="end">0</text>
+<text x="202" y="30" font-size="22" font-weight="700" fill="#222" text-anchor="middle">캄보디아</text>
+<text x="202" y="54" font-size="16" fill="#444" text-anchor="middle">중위연령 26.0세</text>
+<text x="196" y="80" font-size="16" fill="#B45309" text-anchor="end" font-weight="700">남성</text>
+<text x="208" y="80" font-size="16" fill="#6B645E" text-anchor="start" font-weight="700">여성</text>
+<line x1="52" y1="90" x2="52" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="52" y="418" font-size="16" fill="#555" text-anchor="middle">6</text>
+<line x1="102" y1="90" x2="102" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="102" y="418" font-size="16" fill="#555" text-anchor="middle">4</text>
+<line x1="152" y1="90" x2="152" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="152" y="418" font-size="16" fill="#555" text-anchor="middle">2</text>
+<line x1="202" y1="90" x2="202" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="202" y="418" font-size="16" fill="#555" text-anchor="middle">0</text>
+<line x1="252" y1="90" x2="252" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="252" y="418" font-size="16" fill="#555" text-anchor="middle">2</text>
+<line x1="302" y1="90" x2="302" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="302" y="418" font-size="16" fill="#555" text-anchor="middle">4</text>
+<line x1="352" y1="90" x2="352" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="352" y="418" font-size="16" fill="#555" text-anchor="middle">6</text>
+<line x1="202" y1="90" x2="202" y2="398" stroke="#777" stroke-width="1.2"/>
+<rect x="199.8" y="93" width="2.2" height="15" fill="#B45309"/>
+<rect x="202.0" y="93" width="4.5" height="15" fill="#9A9189"/>
+<rect x="197.0" y="110" width="5.0" height="15" fill="#B45309"/>
+<rect x="202.0" y="110" width="8.5" height="15" fill="#9A9189"/>
+<rect x="192.0" y="127" width="10.0" height="15" fill="#B45309"/>
+<rect x="202.0" y="127" width="16.0" height="15" fill="#9A9189"/>
+<rect x="185.0" y="144" width="17.0" height="15" fill="#B45309"/>
+<rect x="202.0" y="144" width="27.3" height="15" fill="#9A9189"/>
+<rect x="176.2" y="161" width="25.8" height="15" fill="#B45309"/>
+<rect x="202.0" y="161" width="37.8" height="15" fill="#9A9189"/>
+<rect x="163.2" y="178" width="38.8" height="15" fill="#B45309"/>
+<rect x="202.0" y="178" width="47.5" height="15" fill="#9A9189"/>
+<rect x="154.8" y="195" width="47.2" height="15" fill="#B45309"/>
+<rect x="202.0" y="195" width="54.0" height="15" fill="#9A9189"/>
+<rect x="151.5" y="212" width="50.5" height="15" fill="#B45309"/>
+<rect x="202.0" y="212" width="55.2" height="15" fill="#9A9189"/>
+<rect x="143.2" y="229" width="58.8" height="15" fill="#B45309"/>
+<rect x="202.0" y="229" width="61.3" height="15" fill="#9A9189"/>
+<rect x="114.8" y="246" width="87.2" height="15" fill="#B45309"/>
+<rect x="202.0" y="246" width="89.8" height="15" fill="#9A9189"/>
+<rect x="107.5" y="263" width="94.5" height="15" fill="#B45309"/>
+<rect x="202.0" y="263" width="97.8" height="15" fill="#9A9189"/>
+<rect x="102.5" y="280" width="99.5" height="15" fill="#B45309"/>
+<rect x="202.0" y="280" width="102.8" height="15" fill="#9A9189"/>
+<rect x="110.5" y="297" width="91.5" height="15" fill="#B45309"/>
+<rect x="202.0" y="297" width="95.5" height="15" fill="#9A9189"/>
+<rect x="102.8" y="314" width="99.2" height="15" fill="#B45309"/>
+<rect x="202.0" y="314" width="99.2" height="15" fill="#9A9189"/>
+<rect x="84.2" y="331" width="117.8" height="15" fill="#B45309"/>
+<rect x="202.0" y="331" width="113.5" height="15" fill="#9A9189"/>
+<rect x="81.5" y="348" width="120.5" height="15" fill="#B45309"/>
+<rect x="202.0" y="348" width="116.3" height="15" fill="#9A9189"/>
+<rect x="72.8" y="365" width="129.2" height="15" fill="#B45309"/>
+<rect x="202.0" y="365" width="123.5" height="15" fill="#9A9189"/>
+<rect x="71.5" y="382" width="130.5" height="15" fill="#B45309"/>
+<rect x="202.0" y="382" width="124.8" height="15" fill="#9A9189"/>
+<text x="202" y="438" font-size="16" fill="#555" text-anchor="middle">전체 인구 대비 %</text>
+<text x="550" y="30" font-size="22" font-weight="700" fill="#222" text-anchor="middle">한국</text>
+<text x="550" y="54" font-size="16" fill="#444" text-anchor="middle">중위연령 45.1세</text>
+<text x="544" y="80" font-size="16" fill="#B45309" text-anchor="end" font-weight="700">남성</text>
+<text x="556" y="80" font-size="16" fill="#6B645E" text-anchor="start" font-weight="700">여성</text>
+<line x1="400" y1="90" x2="400" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="400" y="418" font-size="16" fill="#555" text-anchor="middle">6</text>
+<line x1="450" y1="90" x2="450" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="450" y="418" font-size="16" fill="#555" text-anchor="middle">4</text>
+<line x1="500" y1="90" x2="500" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="500" y="418" font-size="16" fill="#555" text-anchor="middle">2</text>
+<line x1="550" y1="90" x2="550" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="550" y="418" font-size="16" fill="#555" text-anchor="middle">0</text>
+<line x1="600" y1="90" x2="600" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="600" y="418" font-size="16" fill="#555" text-anchor="middle">2</text>
+<line x1="650" y1="90" x2="650" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="650" y="418" font-size="16" fill="#555" text-anchor="middle">4</text>
+<line x1="700" y1="90" x2="700" y2="398" stroke="#E5E1DC" stroke-width="1"/>
+<text x="700" y="418" font-size="16" fill="#555" text-anchor="middle">6</text>
+<line x1="550" y1="90" x2="550" y2="398" stroke="#777" stroke-width="1.2"/>
+<rect x="535.2" y="93" width="14.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="93" width="39.2" height="15" fill="#9A9189"/>
+<rect x="525.0" y="110" width="25.0" height="15" fill="#B45309"/>
+<rect x="550.0" y="110" width="39.0" height="15" fill="#9A9189"/>
+<rect x="513.0" y="127" width="37.0" height="15" fill="#B45309"/>
+<rect x="550.0" y="127" width="45.8" height="15" fill="#9A9189"/>
+<rect x="497.5" y="144" width="52.5" height="15" fill="#B45309"/>
+<rect x="550.0" y="144" width="59.8" height="15" fill="#9A9189"/>
+<rect x="468.2" y="161" width="81.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="161" width="87.2" height="15" fill="#9A9189"/>
+<rect x="449.2" y="178" width="100.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="178" width="102.8" height="15" fill="#9A9189"/>
+<rect x="448.2" y="195" width="101.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="195" width="102.0" height="15" fill="#9A9189"/>
+<rect x="442.0" y="212" width="108.0" height="15" fill="#B45309"/>
+<rect x="550.0" y="212" width="105.8" height="15" fill="#9A9189"/>
+<rect x="455.0" y="229" width="95.0" height="15" fill="#B45309"/>
+<rect x="550.0" y="229" width="91.5" height="15" fill="#9A9189"/>
+<rect x="450.5" y="246" width="99.5" height="15" fill="#B45309"/>
+<rect x="550.0" y="246" width="94.0" height="15" fill="#9A9189"/>
+<rect x="466.2" y="263" width="83.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="263" width="76.0" height="15" fill="#9A9189"/>
+<rect x="457.0" y="280" width="93.0" height="15" fill="#B45309"/>
+<rect x="550.0" y="280" width="80.8" height="15" fill="#9A9189"/>
+<rect x="459.5" y="297" width="90.5" height="15" fill="#B45309"/>
+<rect x="550.0" y="297" width="80.5" height="15" fill="#9A9189"/>
+<rect x="478.2" y="314" width="71.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="314" width="65.5" height="15" fill="#9A9189"/>
+<rect x="492.5" y="331" width="57.5" height="15" fill="#B45309"/>
+<rect x="550.0" y="331" width="54.0" height="15" fill="#9A9189"/>
+<rect x="493.2" y="348" width="56.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="348" width="53.8" height="15" fill="#9A9189"/>
+<rect x="503.0" y="365" width="47.0" height="15" fill="#B45309"/>
+<rect x="550.0" y="365" width="44.8" height="15" fill="#9A9189"/>
+<rect x="518.2" y="382" width="31.8" height="15" fill="#B45309"/>
+<rect x="550.0" y="382" width="30.2" height="15" fill="#9A9189"/>
+<text x="550" y="438" font-size="16" fill="#555" text-anchor="middle">전체 인구 대비 %</text>
+<line x1="286" y1="236.5" x2="270" y2="236.5" stroke="#222" stroke-width="1.6"/>
+<polygon points="266,236.5 274,232.0 274,241.0" fill="#222"/>
+<text x="291" y="242.0" font-size="16" fill="#222" paint-order="stroke" stroke="#fff" stroke-width="3">45~49세</text>
+<text x="360.0" y="480" font-size="16" fill="#444" text-anchor="middle">자료: UN 세계인구전망 2024, 2024년 7월 1일 기준 추계</text>
+<text x="360.0" y="502" font-size="16" fill="#444" text-anchor="middle">85세 이상은 한 칸 · 두 그림의 가로 눈금은 같아요</text>
+</svg>
