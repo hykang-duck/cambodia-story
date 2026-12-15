@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="water-system" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
+<title id="t">앙코르 물 관리 개략도</title>
+<desc id="d">북쪽이 위인 개략도. 위쪽(북쪽)에 구릉이 있고, 시엠립강이 구릉에서 남쪽으로 흐른다. 가운데 위쪽에 성벽으로 둘러싸인 앙코르 톰, 그 서쪽에 물이 찬 서바라이, 동쪽에 지금은 물이 없는 동바라이가 점선으로 있다. 앙코르 톰 남쪽에 해자로 둘러싸인 앙코르와트가 있고, 맨 아래(남쪽)에 톤레삽 호수가 있다. 위치와 크기는 어림이다.</desc>
+<style>
+  #water-system text { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; fill: #2A211B; }
+  #water-system .lbl { font-size: 18px; font-weight: 700; }
+  #water-system .sub { font-size: 16px; font-weight: 500; fill: #5A4D43; }
+  #water-system .note { font-size: 16px; font-weight: 700; fill: #B45309; }
+</style>
+<rect x="0" y="0" width="720" height="520" fill="#FBF7F0"/>
+<!-- 북쪽 구릉 -->
+<path d="M0 78 L60 40 L120 66 L190 28 L260 62 L330 34 L400 64 L470 30 L540 62 L610 36 L670 60 L720 44 L720 0 L0 0 Z" fill="#E3EFE7" stroke="#2F6B4A" stroke-width="2.5" stroke-linejoin="round"/>
+<text class="lbl" x="360" y="24" text-anchor="middle">북~북동쪽 구릉(쿨렌 산 일대)</text>
+<!-- 시엠립강 -->
+<path d="M440 66 C 428 110, 426 150, 426 230 C 426 300, 428 370, 432 428" fill="none" stroke="#3E6A73" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 0"/>
+<text class="sub" x="448" y="110">시엠립강(개략)</text>
+<!-- 서바라이 -->
+<rect x="70" y="130" width="190" height="52" rx="3" fill="#BFD8DE" stroke="#3E6A73" stroke-width="3"/>
+<text class="lbl" x="165" y="116" text-anchor="middle">서바라이</text>
+<text class="sub" x="165" y="162" text-anchor="middle">약 7.8×2.1㎞(어림)</text>
+<!-- 앙코르 톰 -->
+<rect x="290" y="108" width="120" height="120" fill="#F4ECDD" stroke="#7A5B3C" stroke-width="3"/>
+<text class="lbl" x="350" y="162" text-anchor="middle">앙코르 톰</text>
+<text class="sub" x="350" y="186" text-anchor="middle">성벽 안</text>
+<!-- 동바라이 (점선) -->
+<rect x="440" y="168" width="190" height="46" rx="3" fill="none" stroke="#7A5B3C" stroke-width="3" stroke-dasharray="9 7"/>
+<text class="lbl" x="535" y="248" text-anchor="middle">동바라이</text>
+<text class="sub" x="535" y="268" text-anchor="middle">지금은 물 없음</text>
+<!-- 앙코르와트 -->
+<rect x="318" y="262" width="64" height="48" fill="#F4ECDD" stroke="#7A5B3C" stroke-width="3"/>
+<rect x="308" y="252" width="84" height="68" fill="none" stroke="#3E6A73" stroke-width="3"/>
+<text class="lbl" x="396" y="342" text-anchor="end">앙코르와트(해자)</text>
+<!-- 톤레삽 -->
+<path d="M0 438 C 120 410, 240 440, 360 424 C 480 408, 600 438, 720 416 L720 520 L0 520 Z" fill="#BFD8DE" stroke="#3E6A73" stroke-width="3"/>
+<text class="lbl" x="360" y="470" text-anchor="middle">톤레삽 호수 (남쪽)</text>
+<text class="sub" x="360" y="495" text-anchor="middle">건기 모습 · 우기에는 훨씬 넓어져요</text>
+<!-- 북→남 큰 방향 -->
+<path d="M44 220 L44 360" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M32 346 L44 366 L56 346 Z" fill="#B45309"/>
+<text class="note" x="60" y="268">북 → 남</text>
+<text class="note" x="60" y="288">땅이 낮아지는 큰 방향(어림)</text>
+<!-- 북쪽 표시 -->
+<g transform="translate(680 360)"><path d="M0 -36 L-11 -8 L0 -15 L11 -8 Z" fill="#2A211B"/><text class="lbl" x="0" y="14" text-anchor="middle">북</text></g>
+<!-- 안내 -->
+<rect x="60" y="388" width="340" height="30" rx="6" fill="#fff" stroke="#B45309" stroke-width="1.5"/>
+<text class="note" x="230" y="409" text-anchor="middle">개략도(위치와 크기는 어림이에요)</text>
+</svg>
