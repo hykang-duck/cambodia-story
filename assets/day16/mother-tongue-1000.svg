@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mother-tongue-1000" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
+<title id="t">2019년 인구총조사 모어 구성: 인구 1,000명 가운데 몇 명인가</title>
+<desc id="d">2019년 인구총조사에서 어릴 때 처음 배운 말(모어)을 물은 결과를 인구 1,000명 기준으로 나타낸 띠 그림이다. 민족 구성이 아니다. 1,000명 가운데 크메르어 958명, 소수민족 언어 29명, 중국어 6명, 베트남어 5명, 라오어·태국어·기타 2명이다. 크메르어를 뺀 나머지 42명은 아래 띠에서 약 24배 확대해 보여 준다. 이 숫자는 베트남계·중국계 사람들의 수가 아니다.</desc>
+<style>#mother-tongue-1000 text{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;fill:#2A211B} .t1{font-size:22px;font-weight:700} .n{font-size:20px;font-weight:700} .l{font-size:16px;font-weight:700} .s{font-size:16px;font-weight:500;fill:#5A4D43} .v{font-size:18px;font-weight:700}</style>
+<rect width="720" height="520" fill="#fff"/>
+<text class="t1" x="20" y="32">2019년 모어 구성: 인구 1,000명이 모이면</text>
+<rect x="20" y="46" width="680" height="76" rx="8" fill="#FDF3E7" stroke="#B45309" stroke-width="2"/>
+<text class="n" x="36" y="76">모어(어릴 때 처음 배운 말)를 물은 조사예요.</text>
+<text class="n" x="36" y="106">민족 구성이 아니에요.</text>
+<text class="l" x="20" y="158">전체 1,000명</text>
+<rect x="20.00" y="168" width="651.44" height="38" fill="#D6CFC5" stroke="#fff" stroke-width="0.5" data-name="크메르어" data-n="958"/>
+<rect x="671.44" y="168" width="19.72" height="38" fill="#6B6055" stroke="#fff" stroke-width="0.5" data-name="소수민족 언어" data-n="29"/>
+<rect x="691.16" y="168" width="4.08" height="38" fill="#B45309" stroke="#fff" stroke-width="0.5" data-name="중국어" data-n="6"/>
+<rect x="695.24" y="168" width="3.40" height="38" fill="#EBA867" stroke="#fff" stroke-width="0.5" data-name="베트남어" data-n="5"/>
+<rect x="698.64" y="168" width="1.36" height="38" fill="#EDE8E0" stroke="#fff" stroke-width="0.5" data-name="라오어·태국어·기타" data-n="2"/>
+<text class="v" x="32" y="194">크메르어 958명</text>
+<path d="M671.44 206 L700 206 L700 262 L20 262 Z" fill="#FDF3E7" stroke="#B45309" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text class="l" x="360.0" y="238" text-anchor="middle">▼ 오른쪽 끝 42명만 약 24배 확대한 띠</text>
+<text class="s" x="20" y="306" opacity="0"> </text>
+<rect x="20.00" y="262" width="469.52" height="44" fill="#6B6055" stroke="#fff" stroke-width="1" data-name="소수민족 언어" data-n="29"/>
+<rect x="489.52" y="262" width="97.14" height="44" fill="#B45309" stroke="#fff" stroke-width="1" data-name="중국어" data-n="6"/>
+<rect x="586.67" y="262" width="80.95" height="44" fill="#EBA867" stroke="#fff" stroke-width="1" data-name="베트남어" data-n="5"/>
+<rect x="667.62" y="262" width="32.38" height="44" fill="#EDE8E0" stroke="#fff" stroke-width="1" data-name="라오어·태국어·기타" data-n="2"/>
+<text class="v" x="254.8" y="291" text-anchor="middle" style="fill:#fff">소수민족 언어 29명</text>
+<text class="v" x="538.1" y="291" text-anchor="middle" style="fill:#FFFFFF">6</text>
+<text class="l" x="538.1" y="332" text-anchor="middle">중국어 6명</text>
+<text class="v" x="627.1" y="291" text-anchor="middle" style="fill:#2A211B">5</text>
+<text class="l" x="627.1" y="332" text-anchor="middle">베트남어 5명</text>
+<line x1="683.8" y1="306" x2="683.8" y2="356" stroke="#5A4D43" stroke-width="1.5"/>
+<text class="l" x="700" y="374" text-anchor="end">라오어·태국어·기타 2명</text>
+<text class="s" x="20" y="408">소수민족 언어: 참어·고원 지역 집단의 말 등(베트남어·중국어 제외)</text>
+<text class="l" x="20" y="434">이 그림의 숫자는 베트남계·중국계 사람들의 수가 아니에요.</text>
+<text class="s" x="20" y="460">자료: 캄보디아 국가통계청(NIS) 2019 인구총조사 표 2.7.1</text>
+<text class="s" x="20" y="486">해외 노동 이주민 제외 15,552,211명 · 1,000명당 값은 제작팀 반올림</text>
+</svg>
