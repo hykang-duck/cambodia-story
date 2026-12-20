@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="timeline" viewBox="0 0 720 404" width="720" height="404" role="img" aria-labelledby="t d">
+<title id="t">캄보디아의 가톨릭 연표(1555~1990년)</title>
+<desc id="d">1555년부터 1990년까지 아홉 장면을 위에서 아래로 늘어놓은 연표. 간격은 시간에 비례하지 않는다. 채워진 점은 확인된 것, 속이 빈 점선 점은 추정이다. 1555~56년 도미니코회 수사 다 크루스가 약 1년 머묾. 1580년대 초 무렵 도미니코회 수사들이 롱웩에 왔다고 보는 자료가 있음(추정). 1594년 시암이 롱웩을 차지함. 1620년대부터 일본에서 박해를 피한 신자들이 와서 공동체가 커짐. 1660년대 중반 파리외방전교회의 첫 선교사가 옴(1664·65년, 자료마다 다름). 1858~62년 베트남에서 박해를 피한 신자들이 옮겨 옴. 1952~62년 프놈펜 대성당 착공·정면 완성(1975년 철거)(추정). 1975년 교회가 흩어짐. 1990년 공개 미사가 다시 열림.</desc>
+<style>#timeline text{font-family:"Noto Sans KR", "Malgun Gothic", sans-serif;fill:#2A211B} #timeline .y{font-size:17px;font-weight:700;fill:#B45309} #timeline .x{font-size:16.5px} #timeline .n{font-size:14px;fill:#5A4D43} #timeline .h{font-size:22px;font-weight:700}</style>
+<rect width="720" height="404" fill="#fff"/>
+<text class="h" x="16" y="34">1555년부터 1990년까지</text>
+<text class="n" x="262" y="33">간격은 시간에 비례하지 않아요</text>
+<rect x="6" y="58" width="708" height="34" rx="6" fill="#F8F3EA"/>
+<rect x="6" y="126" width="708" height="34" rx="6" fill="#F8F3EA"/>
+<rect x="6" y="194" width="708" height="34" rx="6" fill="#F8F3EA"/>
+<rect x="6" y="262" width="708" height="34" rx="6" fill="#F8F3EA"/>
+<rect x="6" y="330" width="708" height="34" rx="6" fill="#F8F3EA"/>
+<line x1="178" y1="62" x2="178" y2="360" stroke="#7A5B3C" stroke-width="3"/>
+<text class="y" x="16" y="81">1555~56년</text>
+<circle cx="178" cy="75" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="81">도미니코회 수사 다 크루스가 약 1년 머묾</text>
+<text class="y" x="16" y="115">1580년대 초 무렵</text>
+<circle cx="178" cy="109" r="8" fill="#fff" stroke="#B45309" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text class="x" x="198" y="115">도미니코회 수사들이 롱웩에 왔다고 보는 자료가 있음</text>
+<text class="y" x="16" y="149">1594년</text>
+<circle cx="178" cy="143" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="149">시암이 롱웩을 차지함</text>
+<text class="y" x="16" y="183">1620년대부터</text>
+<circle cx="178" cy="177" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="183">일본에서 박해를 피한 신자들이 와서 공동체가 커짐</text>
+<text class="y" x="16" y="217">1660년대 중반</text>
+<circle cx="178" cy="211" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="217">파리외방전교회의 첫 선교사가 옴(1664·65년, 자료마다 다름)</text>
+<text class="y" x="16" y="251">1858~62년</text>
+<circle cx="178" cy="245" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="251">베트남에서 박해를 피한 신자들이 옮겨 옴</text>
+<text class="y" x="16" y="285">1952~62년</text>
+<circle cx="178" cy="279" r="8" fill="#fff" stroke="#B45309" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text class="x" x="198" y="285">프놈펜 대성당 착공·정면 완성(1975년 철거)</text>
+<text class="y" x="16" y="319">1975년</text>
+<circle cx="178" cy="313" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="319">교회가 흩어짐</text>
+<text class="y" x="16" y="353">1990년</text>
+<circle cx="178" cy="347" r="8" fill="#B45309" stroke="#fff" stroke-width="2.5"/>
+<text class="x" x="198" y="353">공개 미사가 다시 열림</text>
+<circle cx="24" cy="381" r="7" fill="#B45309"/>
+<text class="n" x="38" y="386">확인된 것</text>
+<circle cx="130" cy="381" r="7" fill="#fff" stroke="#B45309" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text class="n" x="144" y="386">추정(무렵·~로 보는 자료)</text>
+</svg>
